@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# SSH Keys
+*.pem
